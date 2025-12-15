@@ -1,0 +1,141 @@
+{\rtf1\ansi\deff0
+{\fonttbl{\f0 Times New Roman;}{\f1 Courier New;}}
+{\colortbl;\red34\green34\blue34;}
+\fs28\cf1
+\pard\qc\b Python Data Types — Research & Examples (W3Schools)\b0\par
+\pard\qc Prepared on November 13, 2025\par
+\pard\qc\par
+\pard\b 1) What is a Data Type and Why It Matters\par\b0
+\pard\fi360 
+A data type describes the kind of value a variable holds (such as a number, text, or a collection) and what operations are allowed on it. In Python, the data type is set dynamically when you assign a value, and you can always check it with the type() function. Using correct data types improves correctness (fewer errors), efficiency (right operations and storage), and readability (clear intent for anyone reading the code).
+\par\par
+\pard\b 2) Basic (Scalar) Data Types in Python\par\b0
+\pard\li360\sa120\b int (integer)\par\b0
+\pard\li720 Definition: Whole numbers without a decimal point, of unlimited precision (e.g., -3, 0, 42).\par
+\pard\li720 Example:\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 x = 42
+print(x, type(x))\f0\fs28\par
+\pard\li720 Output:\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 42 <class 'int'>\f0\fs28\par
+\pard\par
+\pard\li360\sa120\b float (floating-point)\par\b0
+\pard\li720 Definition: Numbers with a decimal point or in scientific notation (e.g., 3.14, -0.001, 1e3).\par
+\pard\li720 Example:\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 y = 3.14
+print(y, type(y))\f0\fs28\par
+\pard\li720 Output:\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 3.14 <class 'float'>\f0\fs28\par
+\pard\par
+\pard\li360\sa120\b complex\par\b0
+\pard\li720 Definition: Numbers with a real and an imaginary part, written with 'j' for the imaginary unit (e.g., 2+3j).\par
+\pard\li720 Example:\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 z = 2 + 3j
+print(z, z.real, z.imag, type(z))\f0\fs28\par
+\pard\li720 Output:\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 (2+3j) 2.0 3.0 <class 'complex'>\f0\fs28\par
+\pard\par
+\pard\li360\sa120\b str (string)\par\b0
+\pard\li720 Definition: Text data enclosed in quotes; strings are sequences of Unicode characters.\par
+\pard\li720 Example:\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 s = 'Hello, Python!'
+print(s, len(s), type(s))\f0\fs28\par
+\pard\li720 Output:\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 Hello, Python! 14 <class 'str'>\f0\fs28\par
+\pard\par
+\pard\li360\sa120\b bool (boolean)\par\b0
+\pard\li720 Definition: Logical values True or False; many objects evaluate to True except empty/zero/None.\par
+\pard\li720 Example:\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 print(bool('abc'))
+print(bool(''))
+print(bool(0))
+print(bool(7))\f0\fs28\par
+\pard\li720 Output:\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 True
+False
+False
+True\f0\fs28\par
+\pard\par
+\pard\b 3) Collection Data Types in Python\par\b0
+\pard\fi360 Collections hold multiple items in a single variable. Different collections vary by order, mutability, and whether they allow duplicates.\par\par
+\pard\li360\sa120\b list\par\b0
+\pard\li720 Definition: Ordered, mutable collection that allows duplicates. Written with square brackets [].\par
+\pard\li720 Example:\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 fruits = ['apple', 'banana', 'cherry']
+fruits.append('banana')
+print(fruits, type(fruits))\f0\fs28\par
+\pard\li720 Output:\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 ['apple', 'banana', 'cherry', 'banana'] <class 'list'>\f0\fs28\par
+\pard\par
+\pard\li360\sa120\b tuple\par\b0
+\pard\li720 Definition: Ordered, immutable collection that allows duplicates. Written with parentheses ().\par
+\pard\li720 Example:\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 coords = (10, 20, 10)
+print(coords, type(coords))\f0\fs28\par
+\pard\li720 Output:\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 (10, 20, 10) <class 'tuple'>\f0\fs28\par
+\pard\par
+\pard\li360\sa120\b set\par\b0
+\pard\li720 Definition: Unordered collection of unique items (no duplicates). Written with curly braces \{\}.\par
+\pard\li720 Example:\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 animals = \{'cat', 'dog', 'dog'\}
+animals.add('bird')
+print(animals, type(animals))\f0\fs28\par
+\pard\li720 Output:\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 \{'cat', 'dog', 'bird'\} <class 'set'>   # order may differ\f0\fs28\par
+\pard\par
+\pard\li360\sa120\b dict (dictionary)\par\b0
+\pard\li720 Definition: Mapping of key:value pairs; ordered (Python 3.7+) and mutable; keys are unique.\par
+\pard\li720 Example:\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 student = \{'name': 'Aisha', 'grade': 7\}
+student['grade'] = 8
+print(student, type(student))\f0\fs28\par
+\pard\li720 Output:\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 \{'name': 'Aisha', 'grade': 8\} <class 'dict'>\f0\fs28\par
+\pard\par
+\pard\b 4) Mutable vs. Immutable Types\par\b0
+\pard\fi360 • Mutable objects can change in place (contents can be modified).
+• Immutable objects cannot change once created; operations create new objects.\par\par
+\pard Common immutable types: int, float, bool, str, tuple, frozenset
+Common mutable types: list, dict, set, bytearray\par\par
+\pard\li360 Example:\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 a = 'hi'
+print(id(a))
+a = a + '!'        # creates a NEW string
+print(id(a))
+
+nums = [1, 2]
+print(id(nums))
+nums.append(3)    # modifies the SAME list object
+print(id(nums))\f0\fs28\par
+\pard\li720 Possible Output (ids will vary):\par
+\pard\li720\sb60\sa60\qc
+\f1\fs24 140081055134128
+140081055135280
+140081055259456
+140081055259456\f0\fs28\par
+\pard\b 5) Sources (W3Schools)\par\b0
+\pard\fi360 • Python Data Types — W3Schools
+• Numbers (int, float, complex) — W3Schools
+• Strings — W3Schools
+• Booleans — W3Schools
+• Lists, Tuples, Sets, Dictionaries — W3Schools\par
+}
